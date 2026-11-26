@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="100%" height="100%" role="img" aria-label="Ridhaant 3D Isometric Engineering Skills and Systems Mastery Tower">
+  <defs>
+    <linearGradient id="skBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="50%" stop-color="#0b1224" />
+      <stop offset="100%" stop-color="#060916" />
+    </linearGradient>
+    <pattern id="skGrid" width="52" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 26 0 L 52 15 L 26 30 L 0 15 Z" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.55" />
+    </pattern>
+    <style>
+      @keyframes skFloatA { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+      @keyframes skFloatB { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(5px); } }
+      @keyframes skBeam { to { stroke-dashoffset: -40; } }
+      .sk-a { animation: skFloatA 4.6s ease-in-out infinite; }
+      .sk-b { animation: skFloatB 5.2s ease-in-out infinite; }
+      .sk-beam { stroke-dasharray: 6 5; animation: skBeam 1.5s linear infinite; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="470" rx="18" fill="url(#skBg)" />
+  <rect width="1200" height="470" rx="18" fill="url(#skGrid)" opacity="0.7" />
+  <rect x="1" y="1" width="1198" height="468" rx="17" fill="none" stroke="#1e293b" stroke-width="1.5" />
+
+  <text x="42" y="42" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="22" font-weight="800">3D Isometric Verified Skills &amp; Systems Engineering Matrix</text>
+  <text x="42" y="65" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="13">Every technology and pattern below maps directly to running source code, benchmarks, or test suites in this profile.</text>
+
+  <!-- Left: 4-Layer Stacked 3D Isometric Competency Tower -->
+  <g transform="translate(225, 118)">
+    <!-- Vertical connecting spine -->
+    <path d="M 0,10 L 0,290" fill="none" stroke="#38bdf8" stroke-width="2" class="sk-beam" />
+
+    <!-- Layer 4 Top: HPC & Quant Math -->
+    <g transform="translate(0, 12)">
+      <g class="sk-a">
+        <polygon points="0,-34 148,14 0,62 -148,14" fill="#38bdf8" fill-opacity="0.94" stroke="#bae6fd" stroke-width="1" />
+        <polygon points="-148,14 0,62 0,80 -148,32" fill="#0369a1" />
+        <polygon points="148,14 0,62 0,80 148,32" fill="#075985" />
+        <text x="0" y="18" text-anchor="middle" fill="#082f49" font-family="Consolas, monospace" font-size="12" font-weight="800">CUDA · NUMBA JIT · DECIMAL-28</text>
+      </g>
+    </g>
+
+    <!-- Layer 3: Distributed Systems & Concurrency -->
+    <g transform="translate(0, 96)">
+      <g class="sk-b">
+        <polygon points="0,-34 148,14 0,62 -148,14" fill="#34d399" fill-opacity="0.94" stroke="#a7f3d0" stroke-width="1" />
+        <polygon points="-148,14 0,62 0,80 -148,32" fill="#047857" />
+        <polygon points="148,14 0,62 0,80 148,32" fill="#065f46" />
+        <text x="0" y="18" text-anchor="middle" fill="#022c22" font-family="Consolas, monospace" font-size="12" font-weight="800">ZMQ · PG SERIALIZABLE · CAS</text>
+      </g>
+    </g>
+
+    <!-- Layer 2: Security & Applied Cryptography -->
+    <g transform="translate(0, 180)">
+      <g class="sk-a">
+        <polygon points="0,-34 148,14 0,62 -148,14" fill="#a78bfa" fill-opacity="0.94" stroke="#ddd6fe" stroke-width="1" />
+        <polygon points="-148,14 0,62 0,80 -148,32" fill="#6d28d9" />
+        <polygon points="148,14 0,62 0,80 148,32" fill="#5b21b6" />
+        <text x="0" y="18" text-anchor="middle" fill="#2e1065" font-family="Consolas, monospace" font-size="12" font-weight="800">AES-GCM · ARGON2ID · TOTP · HMAC</text>
+      </g>
+    </g>
+
+    <!-- Layer 1 Base: Full-Stack & DevOps -->
+    <g transform="translate(0, 264)">
+      <polygon points="0,-34 148,14 0,62 -148,14" fill="#fbbf24" fill-opacity="0.94" stroke="#fde68a" stroke-width="1" />
+      <polygon points="-148,14 0,62 0,80 -148,32" fill="#b45309" />
+      <polygon points="148,14 0,62 0,80 148,32" fill="#92400e" />
+      <text x="0" y="18" text-anchor="middle" fill="#451a03" font-family="Consolas, monospace" font-size="12" font-weight="800">REACT 19 · FASTAPI · DOCKER · CI</text>
+    </g>
+  </g>
+
+  <!-- Right 4 Evidence Cards -->
+  <g transform="translate(425, 96)">
+    <!-- Card 1 -->
+    <rect x="0" y="0" width="732" height="78" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.6" />
+    <rect x="0" y="0" width="5" height="78" rx="2" fill="#38bdf8" />
+    <text x="20" y="25" fill="#7dd3fc" font-family="Segoe UI, sans-serif" font-size="14.5" font-weight="800">High-Performance Computing, SIMD Vectorisation &amp; Precision Financial Math</text>
+    <text x="20" y="46" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="12">Skills: CuPy CUDA 12, Numba @njit(parallel=True), SoA broadcasting, Decimal-28 grids, integer-paise &amp; 0.001 ct math.</text>
+    <text x="20" y="65" fill="#64748b" font-family="Consolas, monospace" font-size="11">Proven in: VectorSweep (31.34M evals/s), AlgoStack (gpu_sweep.py), KhetSetu, Gem-Vault</text>
+
+    <!-- Card 2 -->
+    <rect x="0" y="92" width="732" height="78" rx="10" fill="#0f172a" stroke="#34d399" stroke-opacity="0.6" />
+    <rect x="0" y="92" width="5" height="78" rx="2" fill="#34d399" />
+    <text x="20" y="117" fill="#6ee7b7" font-family="Segoe UI, sans-serif" font-size="14.5" font-weight="800">Concurrency Control, Distributed Messaging &amp; Crash-Safe Persistence</text>
+    <text x="20" y="138" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="12">Skills: PG SERIALIZABLE + sorted FOR UPDATE locks, optimistic CAS version checks, ZMQ SNDHWM/LINGER, os.replace() JSON.</text>
+    <text x="20" y="157" fill="#64748b" font-family="Consolas, monospace" font-size="11">Proven in: Nexus-Price-Bus (109.2K msg/s), KhetSetu (63 tests), Gem-Vault (SQLite WAL + IDB)</text>
+
+    <!-- Card 3 -->
+    <rect x="0" y="184" width="732" height="78" rx="10" fill="#0f172a" stroke="#a78bfa" stroke-opacity="0.6" />
+    <rect x="0" y="184" width="5" height="78" rx="2" fill="#a78bfa" />
+    <text x="20" y="209" fill="#ddd6fe" font-family="Segoe UI, sans-serif" font-size="14.5" font-weight="800">Applied Cryptography, Zero-Trust Identity &amp; Tamper-Evident Auditing</text>
+    <text x="20" y="230" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="12">Skills: AES-256-GCM AEAD + AAD, PBKDF2-HMAC (600K), Argon2id, RFC 6238 TOTP, timingSafeEqual HMAC, SHA-256 audit chains.</text>
+    <text x="20" y="249" fill="#64748b" font-family="Consolas, monospace" font-size="11">Proven in: SentinelVault (19/19 core suite), KhetSetu (payments.ts/worker), Electronics-Crm- (RBAC)</text>
+
+    <!-- Card 4 -->
+    <rect x="0" y="276" width="732" height="78" rx="10" fill="#0f172a" stroke="#fbbf24" stroke-opacity="0.6" />
+    <rect x="0" y="276" width="5" height="78" rx="2" fill="#fbbf24" />
+    <text x="20" y="301" fill="#fde68a" font-family="Segoe UI, sans-serif" font-size="14.5" font-weight="800">Full-Stack Product Delivery, 3D Graphics, NLP &amp; Automated QA</text>
+    <text x="20" y="322" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="12">Skills: React 19, TypeScript, Vite, FastAPI, Motor MongoDB, Plotly Dash, VADER NLP, Canvas 3D Phong shaders, Playwright &amp; CI.</text>
+    <text x="20" y="341" fill="#64748b" font-family="Consolas, monospace" font-size="11">Proven in: 3 live GitHub Pages apps (KhetSetu, Gem-Vault, Electronics-Crm-), SentiTrade (17/17), AlgoStack (30 routes)</text>
+  </g>
+</svg>
